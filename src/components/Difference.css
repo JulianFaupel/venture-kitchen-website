@@ -1,6 +1,6 @@
 .difference {
   padding: 120px 0;
-  background: #2F2F2F;
+  background: var(--vk-n900);
 }
 
 .difference__header {

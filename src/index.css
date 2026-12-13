@@ -1,5 +1,30 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap');
 
+/* Gilroy Font */
+@font-face {
+  font-family: 'Gilroy';
+  src: url('https://cdn.jsdelivr.net/gh/nickaversano/public-fonts/fonts/Gilroy-ExtraBold.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Gilroy';
+  src: url('https://cdn.jsdelivr.net/gh/nickaversano/public-fonts/fonts/Gilroy-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Gilroy';
+  src: url('https://cdn.jsdelivr.net/gh/nickaversano/public-fonts/fonts/Gilroy-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --vk-primary: #C88209;
   --vk-secondary: #D8D2CA;
@@ -11,7 +36,7 @@
   --vk-n100: #E1DBD2;
   --vk-n200: #CFC7BD;
   --vk-n700: #545454;
-  --vk-n900: #262626;
+  --vk-n900: #2C3E50;
   --vk-primary-soft: #F4DFBE;
   --vk-primary-strong: #9F6605;
   --vk-radius-sm: 6px;
@@ -45,8 +70,8 @@ body {
 }
 
 h1, h2, h3, h4 {
-  font-family: "DM Serif Display", serif;
-  font-weight: 400;
+  font-family: "Gilroy", sans-serif;
+  font-weight: 700;
   color: var(--vk-n900);
   letter-spacing: -0.02em;
 }
